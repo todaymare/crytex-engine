@@ -1,0 +1,27 @@
+[package]
+name = "engine"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+raylib = "4"
+once_cell = "*"
+itertools = "*"
+tracing = "*"
+tracing-subscriber = "*"
+dyn-clone = "*"
+include_dir = "*"
+# strum = {version = "*",features = ["derive"]}
+# sparseset = "*"
+twox-hash = "*"
+fnv = "*" 
+rayon = "*"
+gen_indices = "*"
+hecs = "*"
+
+engine_derive = { path = "./engine_derive" }
+
+# [lib]
+# proc-macro = true
